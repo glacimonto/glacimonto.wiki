@@ -26,10 +26,13 @@ Welcome to the Glacimonto wiki!
 * Notify when a scenario execution stops or is interrupted or paused
 * Notify when a step execution starts
 * Notify when a step execution stops or is interrupted or paused
+* Notify each step execution status
 
 ### Agent
 
 ## Back office (User-oriented features)
+
+### Scenario Playing
 
 * Play one scenario
 * Play multiple scenarios
@@ -42,5 +45,38 @@ Welcome to the Glacimonto wiki!
 * Define a step as sequential
 * Play a step independently of its containing scenario
 
+
+### Scenario Writing
+
+### Scenario management
+
+* Mark a scenario as Draft
+* Validate a scenario
+* Mark a scenario as NRT 
+  * should be executed as often as possible, at least once a day
+* Automaticaly mark a scenario as NRT
+  * Given a valid scenario (not a draft), when it pass successfully, then it is marked as NRT
+* Create a campaign
+  * Define campaign playing strategy
+    * Once a week, once a day, etc.
+    * Set start and end date of the campaign
+    * Set preferred time slots for palying the campaign
+* Associate a scenario to a campaign
+
+### Global Administration
+
+* Create users
+* Create a project universe
+* Create a test environment
+
+### Project Administration
+
+* Manage users access
+* Deactivate NRT auto-play
+* Select available environment
+
+### Environment
+
+
 ### Web UI
-Front web app specific features 
+Front web app specific features (in-browser, not implemented in back office)
