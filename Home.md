@@ -48,6 +48,18 @@ Welcome to the Glacimonto wiki!
 
 ### Scenario Writing
 
+* A scenario follows GWT format
+* A scenario could have zero Given step
+* A scenario should have at least one When step
+* A scenario should have at least one Then step
+* A step could be functional or technical
+* A functional step is not playable
+
+* I want to write comments about a step
+
+* A step is saved when containing scenario is saved
+* A step is reusable in other scenarios
+
 ### Scenario management
 
 * Mark a scenario as Draft
@@ -55,7 +67,7 @@ Welcome to the Glacimonto wiki!
 * Mark a scenario as NRT 
   * should be executed as often as possible, at least once a day
 * Automaticaly mark a scenario as NRT
-  * Given a valid scenario (not a draft), when it pass successfully, then it is marked as NRT
+  * Given a valid scenario (not a draft), when it passes successfully, then it is marked as NRT
 * Create a campaign
   * Define campaign playing strategy
     * Once a week, once a day, etc.
