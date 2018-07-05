@@ -4,15 +4,26 @@ Welcome to the Glacimonto wiki!
 
 ## Definitions
 
-* **Acceptance Test** : is defined by a title, a description, a persistence source, tags, a creation date, a scenario, a data set
-* **Scenario** : is defined by a tree of steps, with unevaluated variables
-* **Example** : is defined by a tree of steps, with evaluated variables, i.e. replaced by concret values from the Acceptance Test data set
-* **Execution** : is an example processed by the Example Execution Engine
-* **Step** : a step is either **Functional** or **Technical**
-  * **Functional Step** : is a phrase declaring business specific behaviour and a collection of sub-steps
-  * **Technical Step** : is a text declaring specific actions to be processed by the Example Execution Engine.
-    * This is where lies technological coupling beetween the Acceptance Test and IO of your System Under Test.
-    * It doesn't contains sub-steps.
+* **Specification** : is a group of _features_
+
+* **Feature** : is a high level business behavior
+  * Could be backed by one or many User Stories.
+  * Is covered by one or many _test cases_
+
+* **Test Case** : is a specific case that could possibly occur.
+  * It has a purpose (i.e. _The Case_), a description, a source store, tags, a creation date, a _scenario_, a _data set_ etc.
+
+* **Scenario** : is defined by a tree of _steps_, with unevaluated variables
+
+* **Example** : is defined by a tree of _steps_, with evaluated variables, i.e. replaced by concrete values from the _test case_ data set
+
+* **Execution** : is an _example_ processed by the Example Execution Engine
+
+* **Step** : a step is either _functional_ or _technical_
+  * **Functional Step** : is a phrase declaring business specific behavior and a collection of sub-steps
+  * **Technical Step** : is a text declaring a single _action_ to be processed by the Example Execution Engine
+    * This is where lies technological coupling between the _test case_ and IO of your System Under Test
+    * It doesn't contains sub-steps
 
 ## Example Execution Engine (technical features)
 
@@ -59,7 +70,7 @@ Welcome to the Glacimonto wiki!
 * Play a step independently of its containing scenario
 
 
-### Acceptance Test Writing
+### Test Case Writing
 
 * A scenario follows GWT format
 * A scenario could have zero Given step
@@ -79,7 +90,7 @@ Welcome to the Glacimonto wiki!
 * Validate a scenario
 * Mark a scenario as NRT 
   * should be executed as often as possible, at least once a day
-* Automaticaly mark a scenario as NRT
+* Automatically mark a scenario as NRT
   * Given a valid scenario (not a draft), when it passes successfully, then it is marked as NRT
 * Create a campaign
   * Define campaign playing strategy
@@ -100,8 +111,14 @@ Welcome to the Glacimonto wiki!
 * Deactivate NRT auto-play
 * Select available environment
 
-### Environment
+### Defining Personas
+// TODO
 
+### Environment
+// TODO
+
+### Diagnostic
+// TODO
 
 ### Web UI
 Front web app specific features (in-browser, not implemented in back office)
