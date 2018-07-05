@@ -2,31 +2,43 @@ Welcome to the Glacimonto wiki!
 
 # Specifications
 
-## Scenario Execution Engine (technical features)
+## Definitions
+
+* **Acceptance Test** : is defined by a title, a description, a persistence source, tags, a creation date, a scenario, a data set
+* **Scenario** : is defined by a tree of steps, with unevaluated variables
+* **Example** : is defined by a tree of steps, with evaluated variables, i.e. replaced by concret values from the Acceptance Test data set
+* **Execution** : is an example processed by the Example Execution Engine
+* **Step** : a step is either **Functional** or **Technical**
+  * **Functional Step** : is a phrase declaring business specific behaviour and a collection of sub-steps
+  * **Technical Step** : is a text declaring specific actions to be processed by the Example Execution Engine.
+    * This is where lies technological coupling beetween the Acceptance Test and IO of your System Under Test.
+    * It doesn't contains sub-steps.
+
+## Example Execution Engine (technical features)
 
 ### Executions
 
-* Execute one scenario
-* Execute multiple scenarios in parallel
-* Interrupt or Pause an execution
-* Resume an interrupted/paused execution
-* Replay an execution with same data set
-* Retry an execution from a failed step
+* Execute one example
+* Execute multiple examples in parallel
+* Interrupt or Pause an example
+* Resume an interrupted/paused example
+* Replay an example with same data set
+* Retry an example from a failed step
 * Automatically retry a failed step until success or time-out 
 * Automatically retry a set of failed steps until success or time-out
-  * Execute multiple times the same scenario in parallel
-  * Limit parallelized executions which use the same limited resource
-* Execute in parallel multiple steps of one scenario
+  * Execute multiple times the same example in parallel
+  * Limit parallelized examples which use the same limited resource
+* Execute in parallel multiple steps of one example
 * Do not parallelized execution of a sequential step
-* On startup, automatically replay interrupted/paused executions
+* On startup, automatically replay interrupted/paused example
 
 ### Notifications
 
-* Notify when a scenario execution starts
-* Notify when a scenario execution stops or is interrupted or paused
+* Notify when an example execution starts
+* Notify when an example execution stops or is interrupted or paused
 * Notify when a step execution starts
 * Notify when a step execution stops or is interrupted or paused
-* Notify each step execution status
+* Report each step execution status
 
 ### Agent
 
@@ -34,6 +46,7 @@ Welcome to the Glacimonto wiki!
 
 ### Scenario Playing
 
+* Play one example
 * Play one scenario
 * Play multiple scenarios
 * Interrupt a playing scenario
@@ -46,7 +59,7 @@ Welcome to the Glacimonto wiki!
 * Play a step independently of its containing scenario
 
 
-### Scenario Writing
+### Acceptance Test Writing
 
 * A scenario follows GWT format
 * A scenario could have zero Given step
