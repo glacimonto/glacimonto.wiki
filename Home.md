@@ -23,7 +23,7 @@ Welcome to the Glacimonto wiki!
   * **Functional Step** : is a phrase declaring business specific behavior and a collection of sub-steps
   * **Technical Step** : is a text declaring a single _action_ to be processed by the Example Execution Engine
     * This is where lies technological coupling between the _test case_ and IO of your System Under Test
-    * It doesn't contains sub-steps
+    * It doesn't contain sub-steps
 
 ## Example Execution Engine (technical features)
 
