@@ -25,7 +25,7 @@ Welcome to the Glacimonto wiki!
     * This is where lies technological coupling between the _test case_ and IO of your System Under Test
     * It doesn't contain sub-steps
 
-## Example Execution Engine (technical features)
+## Example Execution Engine
 
 ### Executions
 
@@ -53,7 +53,7 @@ Welcome to the Glacimonto wiki!
 
 ### Agent
 
-## Back office (User-oriented features)
+## Back office
 
 ### Scenario Playing
 
@@ -121,4 +121,4 @@ Welcome to the Glacimonto wiki!
 // TODO
 
 ### Web UI
-Front web app specific features (in-browser, not implemented in back office)
+Front web app specific features or UX/UI rendering and behavior
