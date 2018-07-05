@@ -73,8 +73,8 @@ Welcome to the Glacimonto wiki!
 ### Test Case Writing
 
 * A scenario follows GWT format
-* A scenario could have zero Given step
-* A scenario should have at least one When step
+* A scenario could have zero or many Given step
+* A scenario should have only one When step
 * A scenario should have at least one Then step
 * A step could be functional or technical
 * A functional step is not playable
