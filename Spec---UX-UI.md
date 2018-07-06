@@ -1,0 +1,1 @@
+Front web app specific features or UX/UI rendering and behavior
