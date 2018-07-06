@@ -1,3 +1,6 @@
-# Specification
-* [Glossary](glossary)
-* [Collaborative Server]([Spec] Collaborative Server) 
+* Specification
+  * [Glossary](glossary)
+  * [Collaborative Server]([Spec]-Collaborative-Server)
+  * [Execution Engine]([Spec]-Execution-Engine)
+  * [UX/UI]([Spec]-UX-UI)
+  
