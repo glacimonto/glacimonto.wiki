@@ -1,2 +1,2 @@
 # Specification
-* [[Spec] Collaborative Server](Collaborative Server) 
+* [Collaborative Server]([Spec] Collaborative Server) 
