@@ -1,20 +1,31 @@
 # Example Execution Engine
 
-## Executions
+## Execution controls
 
 * Execute one example
 * Execute multiple examples in parallel
-* Interrupt or Pause an example
-* Resume an interrupted/paused example
-* Replay an example with same data set
-* Retry an example from a failed step
-* Automatically retry a failed step until success or time-out 
-* Automatically retry a set of failed steps until success or time-out
-  * Execute multiple times the same example in parallel
-  * Limit parallelized examples which use the same limited resource
+* Interrupt an example execution
+* Pause an example execution
+* Resume a paused example execution
+* Replay an example execution with same context
+* Retry an example from a failed step with same context
+* On startup, automatically replay interrupted/paused example
+
+### Step Execution Strategies
+
+* Retry a failed step until success or time-out
+* Retry a set of failed steps until success or time-out
+* Execute multiple times the same example in parallel
+* Fail example execution at first step failure
+* Fail-at-end
+* Mark a step as "non-blocking on failure"
+  * Try continuing execution but final status should be KO
+* Mark a step as "breakpoint"
+  * Example execution is paused on this step
 * Execute in parallel multiple steps of one example
 * Do not parallelized execution of a sequential step
-* On startup, automatically replay interrupted/paused example
+
+* Limit parallelized examples which use the same limited resource
 
 ## Reporting
 
