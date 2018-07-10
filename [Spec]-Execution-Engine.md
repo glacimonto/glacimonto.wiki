@@ -9,7 +9,7 @@
 * Resume a paused example execution
 * Replay an example execution with same context
 * Retry an example from a failed step with same context
-* On startup, automatically replay interrupted/paused example
+* On startup, automatically replay examples interrupted or paused by a non-human cause
 
 ### Step Execution Strategies
 
