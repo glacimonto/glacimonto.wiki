@@ -46,11 +46,12 @@
 
 * Create users
 * Create a project universe
-* Create a test environment
+* Manage how users are authenticated (LDAP, SSO, etc.)
 
 # Project Administration
 
 * Manage users access
+* Create a test environment
 * Deactivate NRT auto-play
 * Select available environment
 
@@ -58,7 +59,15 @@
 // TODO
 
 # Managing Environment
-// TODO
+* Test that a Target is reachable
+* Create a Target
+* Create Target group
 
 # Diagnostic
-// TODO
+* Define data to be collected with abnormal value patterns
+  * from Time-Series systems (like Graphite or Prometheus)
+  * from log collection systems (like ElasticSearch or GrayLog)
+* Display error events (with links to the source)
+  * during Scenario execution
+  * on past Scenario execution
+  * on a project Dashboard
