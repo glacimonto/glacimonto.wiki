@@ -18,3 +18,4 @@
   * **Technical Step** : is a text declaring a single _action_ to be processed by the Example Execution Engine
     * This is where lies technological coupling between the _test case_ and IO of your System Under Test
     * It doesn't contain sub-steps
+    * It can be marked as _teardown_ to be executed at the end of the _execution_, regardless of the status
