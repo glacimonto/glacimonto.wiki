@@ -4,4 +4,4 @@
   * [Execution Engine]([Spec]-Execution-Engine)
   * [UX/UI]([Spec]-UX-UI)
 * Architecture
-  * [Global](Global-Application-Architecture)
+  * [Global]([Arch]-Global-Application-Architecture)
