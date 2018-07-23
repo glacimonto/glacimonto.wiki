@@ -1,4 +1,4 @@
-Global architecture with one master and mutiple agents:
+With one master and mutiple agents:
 ```               
                               +------------+
                               |   Master   |
