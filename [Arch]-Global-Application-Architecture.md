@@ -20,7 +20,7 @@ With one master and mutiple agents:
        |              +-----------------------+
        |
        |
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -    Network isolation
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Network isolation
        |
        |
        |
@@ -31,6 +31,5 @@ With one master and mutiple agents:
  |   Agent   +------------>+ Fourth Endpoint of the|
  +-----------+             |   System Under Test   |
                            +-----------------------+
-
 ```
 
