@@ -3,4 +3,5 @@
   * [Collaborative Server]([Spec]-Collaborative-Server)
   * [Execution Engine]([Spec]-Execution-Engine)
   * [UX/UI]([Spec]-UX-UI)
-  
+* Architecture
+  * [Global](Global-Application-Architecture)
