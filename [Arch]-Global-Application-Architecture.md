@@ -33,3 +33,4 @@ With one master and mutiple agents:
                            +-----------------------+
 ```
 
+> Edited with http://asciiflow.com/
