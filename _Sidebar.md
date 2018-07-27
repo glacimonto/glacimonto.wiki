@@ -6,3 +6,4 @@
 * Architecture
   * [Global]([Arch]-Global-Application-Architecture)
   * [Master Anatomy]([Arch]-Master-Anatomy)
+* [Bibliography](External-resources,-references-and-bibliography)
